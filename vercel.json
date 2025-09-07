@@ -1,0 +1,12 @@
+{
+  "buildCommand": "cd Website && npm ci && npm run build",
+  "outputDirectory": "Website/dist",
+  "installCommand": "cd Website && npm ci",
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
