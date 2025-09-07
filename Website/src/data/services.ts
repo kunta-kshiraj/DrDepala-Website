@@ -1,0 +1,18 @@
+export const SERVICES = [
+  "Anxiety",
+  "Depression",
+  "Panic Disorder",
+  "Bipolar Disorder",
+  "Schizophrenia",
+  "Dementia",
+  "ADD / ADHD",
+  "Autism Spectrum",
+  "Oppositional Defiant Disorder",
+  "Parenting Difficulties",
+  "School Refusal",
+  "Eating Disorders",
+  "Obsessive-Compulsive Disorder",
+  "Trauma / PTSD",
+  "Alcohol & Drug Dependence",
+  "Dual-diagnosis Care",
+];
